@@ -6,7 +6,7 @@ const heroGarden = heroGardenImg.src;
 
 /**
  * Six Senses–style opener: a single full-bleed frame, a slow drift,
- * one quiet serif statement bottom-left, and a map link.
+ * and a map link. No headline copy — the photograph carries the moment.
  *
  * NOTE: this is the single largest, most-stretched image on the site
  * (100svh full-bleed), so it uses the HD garden asset rather than one
@@ -36,16 +36,9 @@ export function SsHero() {
         transition={{ duration: 1.4, delay: 0.3, ease: [0.19, 1, 0.22, 1] }}
         className="mx-auto w-full max-w-[1400px]"
       >
-        <h1 className="max-w-[19ch] text-balance font-serif text-[2.35rem] font-light leading-[1.08] sm:text-5xl lg:text-[4.25rem]">
-          Some hotels you visit. Ghion, you remember —
-          <span className="italic">
-            {" "}
-            seven hectares of garden in the heart of Addis.
-          </span>
-        </h1>
         <a
           href="#location"
-          className="mt-10 inline-flex items-center gap-3 border-b border-parch/40 pb-1 text-[11px] uppercase tracking-[0.32em] text-parch/85 transition-colors hover:border-parch hover:text-parch"
+          className="inline-flex items-center gap-3 border-b border-parch/40 pb-1 text-[11px] uppercase tracking-[0.32em] text-parch/85 transition-colors hover:border-parch hover:text-parch"
         >
           View the grounds on map
           <span aria-hidden>&rsaquo;</span>
